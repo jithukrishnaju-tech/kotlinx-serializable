@@ -40,7 +40,8 @@ class MainActivity : ComponentActivity() {
             JetpackcomposelearningTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { padding ->
                     Column(modifier = Modifier.padding(padding)) {
-                        CountriesScreen(viewModel)
+//                        CountriesScreen(viewModel)
+                        App()
                     }
                 }
             }
@@ -56,19 +57,19 @@ class MainActivity : ComponentActivity() {
         }
 
         Column(modifier = Modifier.padding(16.dp)) {
-            Text(
-                text = "World countries",
-                style = MaterialTheme.typography.titleLarge,
-                modifier = Modifier.padding(bottom = 8.dp)
-            )
-            LazyColumn(
-                modifier = Modifier.fillMaxSize(),
-                verticalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                items(countries) {
-                    CountryListItem(country = it)
-                }
-            }
+//            Text(
+//                text = "World countries",
+//                style = MaterialTheme.typography.titleLarge,
+//                modifier = Modifier.padding(bottom = 8.dp)
+//            )
+//            LazyColumn(
+//                modifier = Modifier.fillMaxSize(),
+//                verticalArrangement = Arrangement.spacedBy(8.dp)
+//            ) {
+//                items(countries) {
+//                    CountryListItem(country = it)
+//                }
+//            }
         }
     }
 
