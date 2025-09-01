@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="Theme.Jetpackcomposelearning" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Jetpackcomposelearning" parent="android:Theme.Material.Light.NoActionBar" >
+        <item name="android:statusBarColor">@android:color/darker_gray</item>
+    </style>
+    <style name="Theme.Jetpackcomposelearning.splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenAnimatedIcon">@drawable/group_26</item>
+        <item name="windowSplashScreenBackground">@color/primary</item>
+        <item name="windowSplashScreenAnimationDuration">1200</item>
+        <item name="postSplashScreenTheme">@style/Theme.Jetpackcomposelearning</item>
+    </style>
 </resources>
